@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Model School SMS</string>
+    <string name="school_title_hi">शासकीय मॉडल उच्चतर माध्यमिक विद्यालय, धार (म.प्र.)</string>
+    <string name="school_subtitle_hi">स्कूल शिक्षा विभाग, मध्य प्रदेश शासन</string>
+    <string name="portal_tagline">Student Management System (SMS)</string>
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_directory">छात्र सूची</string>
+    <string name="nav_tax">आयकर APA</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="action_add_student">नया प्रवेश</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="action_share">साझा करें</string>
+    <string name="action_print">प्रिंट / PDF</string>
+    <string name="action_back">वापस जाएं</string>
+    <string name="action_sign_out">लॉग आउट</string>
+    <string name="login_title">पोर्टल लॉगिन</string>
+    <string name="login_username_label">यूज़र आईडी (Username)</string>
+    <string name="login_password_label">पासवर्ड (Password)</string>
+    <string name="login_captcha_label">कैप्चा कोड दर्ज करें</string>
+    <string name="login_button">लॉगिन करें</string>
+    <string name="cd_school_emblem">School institutional emblem</string>
+    <string name="cd_refresh_captcha">Refresh numeric captcha</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_search_students">Search students</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>
